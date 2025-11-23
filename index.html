@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ЭкоКухни — кухни и шкафы на заказ</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#home">ЭкоКухни</a>
+    <nav class="nav">
+      <a href="#home">Главная</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#quiz">Квиз</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <button id="startQuiz" class="cta">Начать квиз</button>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Кухни и шкафы на заказ в эко-стиле</h1>
+        <p>Индивидуальный проект, разумные цены и экологичные материалы. Пройдите удобный квиз и получите точную смету и рекомендации.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#quiz">Пройти квиз</a>
+          <a class="btn ghost" href="#catalog">Посмотреть каталог</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" class="hero-svg">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#A3E4C5"/>
+              <stop offset="1" stop-color="#70C1A1"/>
+            </linearGradient>
+          </defs>
+          <rect x="10" y="40" rx="18" ry="18" width="580" height="320" fill="url(#g)"/>
+          <g transform="translate(60,80)">
+            <rect width="220" height="140" rx="12" fill="#fff" opacity="0.9"/>
+            <rect x="10" y="10" width="200" height="30" rx="6" fill="#F4F6F4"/>
+            <rect x="10" y="50" width="180" height="70" rx="6" fill="#E8F6EE"/>
+          </g>
+          <circle cx="480" cy="330" r="40" fill="#F7F7F7" opacity="0.6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="container catalog">
+    <h2>Каталог популярных решений</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="card-art eco-wood"></div>
+        <h3>Модульная кухня "Лес"</h3>
+        <p>Тёплые натуральные оттенки и устойчивые материалы.</p>
+        <div class="card-actions"><button class="btn small" data-product="Модульная кухня 'Лес'">Узнать цену</button></div>
+      </article>
+      <article class="card">
+        <div class="card-art eco-min"></div>
+        <h3>Минимализм "Белый свет"</h3>
+        <p>Бесшовные фасады и лаконичный дизайн для компактных пространств.</p>
+        <div class="card-actions"><button class="btn small" data-product="Минимализм 'Белый свет'">Узнать цену</button></div>
+      </article>
+      <article class="card">
+        <div class="card-art eco-green"></div>
+        <h3>Эко-гарнитур "Оазис"</h3>
+        <p>Экологичные покрытия и функциональные решения хранения.</p>
+        <div class="card-actions"><button class="btn small" data-product="Эко-гарнитур 'Оазис'">Узнать цену</button></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="quiz" class="container quiz-section">
+    <h2>Квиз: составим вашу идеальную кухню</h2>
+    <div class="quiz-card">
+      <div id="steps" class="steps">
+        <div class="step active" data-step="1">
+          <h3>1. Площадь кухни</h3>
+          <div class="row">
+            <label><input type="radio" name="area" value="малая (до 6 м²)"> малая (до 6 м²)</label>
+            <label><input type="radio" name="area" value="средняя (6–12 м²)"> средняя (6–12 м²)</label>
+            <label><input type="radio" name="area" value="большая (более 12 м²)"> большая (более 12 м²)</label>
+          </div>
+        </div>
+        <div class="step" data-step="2">
+          <h3>2. Стиль</h3>
+          <div class="row">
+            <label><input type="radio" name="style" value="эко"> эко</label>
+            <label><input type="radio" name="style" value="скандинавский"> скандинавский</label>
+            <label><input type="radio" name="style" value="минимализм"> минимализм</label>
+          </div>
+        </div>
+        <div class="step" data-step="3">
+          <h3>3. Материалы фасада</h3>
+          <div class="row">
+            <label><input type="checkbox" name="materials" value="натуральное дерево"> натуральное дерево</label>
+            <label><input type="checkbox" name="materials" value="ламинат с эко-покрытием"> ламинат с эко-покрытием</label>
+            <label><input type="checkbox" name="materials" value="эмаль/лак"> эмаль/лак</label>
+          </div>
+        </div>
+        <div class="step" data-step="4">
+          <h3>4. Хранение и техника</h3>
+          <div class="row">
+            <label><input type="checkbox" name="features" value="угловые шкафы"> угловые шкафы</label>
+            <label><input type="checkbox" name="features" value="встроенная техника"> встроенная техника</label>
+            <label><input type="checkbox" name="features" value="выдвижные ящики"> выдвижные ящики</label>
+          </div>
+        </div>
+        <div class="step" data-step="5">
+          <h3>5. Бюджет</h3>
+          <div class="row">
+            <label><input type="radio" name="budget" value="до 150000"> до 150 000 ₽</label>
+            <label><input type="radio" name="budget" value="150000-350000"> 150 000–350 000 ₽</label>
+            <label><input type="radio" name="budget" value="более 350000"> более 350 000 ₽</label>
+          </div>
+        </div>
+        <div class="step" data-step="6">
+          <h3>6. Контакты для расчёта</h3>
+          <div class="row col">
+            <input id="clientName" placeholder="Имя" type="text" />
+            <input id="clientPhone" placeholder="Телефон или e‑mail" type="text" />
+          </div>
+        </div>
+        <div class="step" data-step="7">
+          <h3>Готово</h3>
+          <p id="summaryText"></p>
+          <div class="row">
+            <button id="submitQuiz" class="btn">Отправить запрос</button>
+            <button id="restart" class="btn ghost">Пройти заново</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-controls">
+        <button id="prev" class="btn ghost">Назад</button>
+        <div class="progress"><span id="progressText">Шаг 1 из 7</span></div>
+        <button id="next" class="btn">Далее</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container contact">
+    <h2>Контакты</h2>
+    <p>Мы работаем по всей стране. Напишите или позвоните — подготовим проект и смету.</p>
+    <div class="contact-grid">
+      <div>
+        <strong>ЭкоКухни</strong>
+        <p>info@ecokuhni.example</p>
+        <p>+7 (900) 123-45-67</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <input placeholder="Имя" name="name" />
+        <input placeholder="Телефон или e‑mail" name="contact" />
+        <textarea placeholder="Сообщение" name="message"></textarea>
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© ЭкоКухни 2025</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
